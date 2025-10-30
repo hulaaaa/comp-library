@@ -1,0 +1,44 @@
+.input-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+}
+.input-field {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+  padding-right: 60px; 
+  box-sizing: border-box;
+}
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  font-size: 18px;
+  color: #555;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.eye-icon {
+  right: 10px;
+}
+
+
+.clear-icon {
+  right: 40px; 
+  font-size: 14px;
+}
+
+.input-field:not(:placeholder-shown) ~ .clear-icon:last-child {
+  right: 10px;
+}
